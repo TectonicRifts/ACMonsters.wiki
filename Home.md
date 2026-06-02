@@ -1,3 +1,4 @@
+# Overview
 A tool for updating monsters (i.e., weenies of the creature type), with the ability to do batch updates. It works based on a find and replace principle, so anything that is not updated simply carries over. This means that special properties, such as custom texture map and animation part tables are preserved.
 
 The program supports updating attributes, skills, ratings, armor and resistance mods. Other common properties can also be set (e.g., kill quest, clothing base, treasure profile, and generator properties). 
