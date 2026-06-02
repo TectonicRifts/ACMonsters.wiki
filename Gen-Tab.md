@@ -23,6 +23,7 @@ This only applies to event generators, and sets the delay between activating the
 ---
 
 **Gen Event**
+
 Use only for event generators. Sets the name of the event that must be active for the generator to work.
 
 ## Standalone Generators
