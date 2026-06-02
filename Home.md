@@ -8,10 +8,10 @@ The program also displays effective and pcap skills for a creature, and how like
 
 For convenience, there is support for creating quests, kill tasks, events, simple recipes, portals, and generators, including generators with a specific spawn locations (pasted via /myloc). 
 
-Single Files
+# Single Files
 Use the Open File button to load a creature weenie. On each tab, enter values for the desired properties, and click Set. When done, click Save. 
 
-Batch Updates 
+# Batch Updates 
 Use the Open Folder button to load any number of weenies whose name contains anything entered in the Name contains field. On a given tab, set the values for the desired properties, and click the Run Batch button. 
 
 The updated files are saved in a separate folder accessed via the Output button.
