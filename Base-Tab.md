@@ -1,4 +1,3 @@
-# Base Tab
 All fields on this tab are optional. If a field is left blank, its current value (if any) will carry over.
 
 ### Name
