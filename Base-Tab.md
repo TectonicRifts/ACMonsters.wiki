@@ -46,9 +46,13 @@ The amount of time (in seconds) before the creature disappears from the world.
 
 Use when creatures should be able to fight each other. Set it to mark the creature as a member of a faction. The creature will attack any other that does not have the same faction bits. For example, set some to 8 and others to 16.
 
+---
+
 **Wield and Death Treasure**
 
 The treasure profiles that determine what a creature will wield and drop on death, respectively. 
+
+---
 
 **Health Rate**
 
