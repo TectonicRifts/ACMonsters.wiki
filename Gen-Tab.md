@@ -46,13 +46,8 @@ A paste of /myloc in the form:
 Click on Add Loc to add a generator table entry that will spawn something at that specific location. Use the Clear Locs button to clear all added specific locations and start over.
 
 **Loc Facing**
+
 If desired, use to set the way the generated object is facing (such as N, S, E, etc.). This saves the time required to manually edit the last 4 values of the /myloc paste.
 
-
-
-
-
-
- 
 
 
