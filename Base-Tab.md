@@ -1,6 +1,6 @@
 All fields on this tab are optional. If a field is left blank, its current value (if any) will carry over.
 
-## DID
+---
 
 **Name**
 
@@ -10,7 +10,7 @@ The creature's name, such as Drudge Prowler.
 
 Name of the kill task associated with that creature.
 
-## Bool
+---
 
 **Edge Slide**
 
