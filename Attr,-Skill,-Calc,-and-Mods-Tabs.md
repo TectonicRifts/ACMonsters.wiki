@@ -36,7 +36,7 @@ A lower value means weaker armor against a specific damage type.
 
 Magic damage against the creature is multiplied by this value, so a lower value will result in higher resistance.
 
-## Ratings
+---
 
 **Overpower**
 
