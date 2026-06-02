@@ -1,4 +1,4 @@
-Use these tabs to set creature attributes, vitals (health, stamina, mana) and common skills. 
+Use these tabs to set creature attributes, vitals (health, stamina, mana), common skills, as well as ratings, armor and resistance mods. 
 
 ## Attributes
 
@@ -25,3 +25,19 @@ This holds monster skill constant and varies the player skill.
 **Plot Monster Range**
 
 This holds player skill constant and varies the monster skill.
+
+## Ratings, Armor and Resist Mods
+
+**Armor**
+
+A lower value means weaker armor against a specific damage type.
+
+**Resist**
+
+Magic damage against the creature is multiplied by this value, so a lower value will result in higher resistance.
+
+## Ratings
+
+**Overpower**
+
+The percent chance a creature will ignore melee, magic and missile defense, and will be guaranteed to hit the player. 
