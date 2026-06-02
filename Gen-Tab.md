@@ -27,7 +27,7 @@ Use only for event generators. Sets the name of the event that must be active fo
 
 ## Standalone Generators
 
-For convenience, the Gen Table section of the tab can be used to create standalone generators. Also use this to create desired generator tables that can be copy and pasted inside creatures. 
+For convenience, the Gen Table section of the tab can be used to create standalone generators. Also use this to create desired generator tables that can be copied and pasted inside creatures. 
 
 **Template**
 
