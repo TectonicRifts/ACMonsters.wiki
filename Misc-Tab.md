@@ -2,7 +2,7 @@ On this tab, create quests, kill tasks, and events.
 
 **Min and Max Delta**
 
-If the quest is repeatable, min delta is the timer in seconds (e.g., 72000 for a 20 hour timer), and max delta should be -1. For a one time flag, min and max delta should be 0 and 1.
+If the quest is repeatable, min delta is the timer in seconds (e.g., enter 72000 for a 20 hour timer), and max delta should be -1. For a one time flag, min and max delta should be 0 and 1.
 
 **Event State**
 
