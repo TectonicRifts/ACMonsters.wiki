@@ -6,7 +6,7 @@ Enter a name to either stamp a quest on entering the portal, or to quest restric
 
 * If a name is entered, but quest restrict is not checked, the portal will stamp a quest on entry (sets string property 33).
 
-* If a name is entered and quest restrict is checked, the portal will be quest restricted (sets string property 37).
+* If a name is entered and quest restrict is checked, the portal will instead be quest restricted (sets string property 37).
 
 **Loc Paste**
 
