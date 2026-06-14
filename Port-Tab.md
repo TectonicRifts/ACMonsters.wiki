@@ -1,12 +1,8 @@
 Use this tab to create standalone portals. 
 
-**Quest Name and Quest Restrict**
+**Quest Stamp and Restrict**
 
-Enter a name to either stamp a quest on entering the portal, or to quest restrict the portal. 
-
-* If a name is entered, but quest restrict is not checked, the portal will stamp a quest on entry (sets string property 33).
-
-* If a name is entered and quest restrict is checked, the portal will instead be quest restricted (sets string property 37).
+Use to either stamp a quest on entering the portal, or to quest restrict the portal. 
 
 **Loc Paste**
 
