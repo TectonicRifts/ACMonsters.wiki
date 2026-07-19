@@ -7,7 +7,7 @@ The spell table can be edited, and spells can be upgraded automatically. The cas
 
 The program also displays effective and pcap skills for a creature, and how likely a player is to land or evade attacks based on a predefined player profile (currently, this is based on an average max player). A skill calculator is included. 
 
-For convenience, there is support for creating quests, kill tasks, events, simple recipes, portals, and generators, including generators with a specific spawn locations (pasted via /myloc). 
+For convenience, there is support for creating quests, kill tasks, events, simple recipes, portals, and generators, including generators with specific spawn locations (pasted via /myloc). 
 
 # Single Files
 Use the Open File button to load a creature weenie. On each tab, enter values for the desired properties, and click Set. When done, click Save. 
