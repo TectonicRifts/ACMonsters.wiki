@@ -24,13 +24,13 @@ Effects like acid or lightning are attached to that setup and will carry over. Y
 
 Find the setup from the previous step in ACViewer, and you'll see it has parts. Weapons usually only have one part, with an index of 0.
 
-Click on the little arrow to expand the parts and you'll see that for 0x02001112, there is only one part with an index of 0 and a value of 01003357. This is the hex value of the gfx object for that part. If there were multiple parts, each would have its own gfx object. The gfx objects are called model ids in the json file, and are written in the form 0x01003357.
+Click on the little arrow to expand the parts. For 0x02001112, there is only one part with an index of 0 and a value of 01003357. This is the hex value of the gfx object for that part. If there were multiple parts, each would have its own gfx object. The gfx objects are called model ids in the json file, and are written in the form 0x01003357.
 
 Enter 01003357 for gfx object in ACMonsters.
 
 ## Step 4 - Surface Textures
 
-In ACViewer, click on the part, and you'll be taken to the gfx object for that part. You'll see the gfx object has surfaces (click on the little arrow to expand the surfaces). For 01003357, the hex values for two surfaces will be listed (08001054 and 08001055).
+In ACViewer, click on the part to be taken to the gfx object for that part. You'll see the gfx object has surfaces (click on the little arrow to expand the surfaces). For 01003357, the hex values for two surfaces will be listed (08001054 and 08001055).
 
 These values are not used in the file! Instead, click on one of them (click on 08001054 first) to be taken to the surface. The surface texture listed for it is 0500243D.
 
