@@ -6,9 +6,11 @@ The example below modifies a weapon by creating a new clothing base for it.
 
 ## Step 1 - Clothing Base
 
-Create a new clothing base in hex. For example, 0x10000938. 
-Enter 10000938 for clothing base in ACMonsters.
+Create a new clothing base in hex. For example, 0x10000938.
+You can simply enter 10000938 for clothing base in ACMonsters.
+
 (This must not match any existing clothing base in AC, or any other custom clothing base. To verify it doesn't match any in AC, search for it in ACViewer using the CTRL+F shortcut or go to Tools->Find DID and enter it in the search box.)
+
 This becomes the id in the json file in the form 0x10000938 and also the json file name in the form 10000938.
 
 ## Step 2 - Setup DID
