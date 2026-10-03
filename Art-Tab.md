@@ -32,7 +32,7 @@ Enter 01003357 for gfx object in ACMonsters.
 
 In ACViewer, click on the part to be taken to the gfx object for that part. You'll see the gfx object has surfaces (click on the little arrow to expand the surfaces). For 01003357, the hex values for two surfaces will be listed (08001054 and 08001055).
 
-These values are not used in the file! Instead, click on one of them (click on 08001054 first) to be taken to the surface. The surface texture listed for it is 0500243D.
+These values are NOT used in the file! Instead, click on one of them (click on 08001054 first) to be taken to the surface. The surface texture listed for it is 0500243D.
 
 This is the hex for that surface texture and corresponds to the current (old) texture. It's the one you want to replace.
 Enter 0500243D for the old texture in ACMonsters.
