@@ -2,6 +2,8 @@ Use to change the visual appearance of a weenie or to create a custom clothing b
 
 # Custom Clothing
 
+The example below modifies a weapon by creating a new clothing base for it.
+
 ## Step 1 - Clothing Base
 
 Create a new clothing base in hex. For example, 0x10000938. 
