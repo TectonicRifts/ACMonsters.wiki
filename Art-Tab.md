@@ -42,7 +42,9 @@ For example, enter 0500234A for the new texture in ACMonsters.
 
 Click the add texture button.
 
-Do the same for the second surface (which was 08001055). In ACViewer, use the CTRL+F keyboard shortcut or go to Tools->Find DID, and enter 08001055. This will take you directly to it. Under surface texture for this surface, you'll see 0500243E (this is the old texture to replace). For the old texture, enter 0500243E. For new texture, enter 0500234B. Click the add texture button.
+Do the same for the second surface (which was 08001055). In ACViewer, use the CTRL+F keyboard shortcut or go to Tools->Find DID, and enter 08001055. This will take you directly to it. Under surface texture for this surface, you'll see 0500243E (this is the old texture to replace). 
+
+For the old texture, enter 0500243E. For new texture, enter 0500234B. Click the add texture button.
 
 Click the make clothing button. This will create the json file. To find the file, click the output button on the toolbar at the bottom to open the output folder. The file will be in the clothing folder.
 
